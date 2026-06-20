@@ -1,0 +1,45 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "xiaomi/mimo-v2-omni",
+  "small_model": "xiaomi/mimo-v2-omni",
+  "shell": "powershell",
+  "instructions": [
+    ".kiro/steering/sera-rules.md",
+    ".kiro/steering/tech.md",
+    ".kiro/steering/structure.md",
+    ".kiro/steering/product.md"
+  ],
+  "permission": {
+    "read": "allow",
+    "glob": "allow",
+    "grep": "allow",
+    "list": "allow",
+    "edit": "allow",
+    "bash": {
+      "flutter *": "allow",
+      "dart *": "allow",
+      "git *": "allow",
+      "dir": "allow",
+      "ls": "allow",
+      "*": "ask"
+    },
+    "websearch": "allow",
+    "webfetch": "allow"
+  },
+  "agent": {
+    "build": {
+      "steps": 50
+    }
+  },
+  "compaction": {
+    "auto": true,
+    "tail_turns": 15,
+    "prune": true
+  },
+  "tool_output": {
+    "max_lines": 300,
+    "max_bytes": 16384
+  },
+  "formatter": true,
+  "lsp": true
+}

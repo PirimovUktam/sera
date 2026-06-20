@@ -1,0 +1,33 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  # Codegen va generatsiya qilingan fayllar lint tekshiruvidan chiqariladi —
+  # ular qo'lda tahrirlanmaydi va minglab soxta lint chiqarmasligi uchun.
+  exclude:
+    - "**/*.freezed.dart"
+    - "**/*.g.dart"
+    - "lib/l10n/app_localizations*.dart"
+
+linter:
+  # F6 Phase 1 — past-churn, yuqori-qiymatli qo'shimcha qoidalar.
+  # Async lifecycle, resurs tozalash va AI-generatsiya izchilligi uchun.
+  rules:
+    - unawaited_futures
+    - directives_ordering
+    - require_trailing_commas
+    - prefer_final_locals
+    - always_declare_return_types
+    - close_sinks
+    - cancel_subscriptions
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options

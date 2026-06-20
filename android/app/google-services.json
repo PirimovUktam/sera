@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537961171380",
+    "project_id": "sera-app11",
+    "storage_bucket": "sera-app11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537961171380:android:708c2684ab269767bccae1",
+        "android_client_info": {
+          "package_name": "uz.sera.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyEgvPMl4uxM87SrBYj5RyJSL9BwsDHvE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

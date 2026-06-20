@@ -1,0 +1,280 @@
+{
+    "@@locale": "uz",
+    "appName": "Sera",
+    "appSlogan": "Go'zallik sirlari",
+    "navHome": "Bosh sahifa",
+    "navCatalog": "Katalog",
+    "navCategories": "Kategoriya",
+    "navCart": "Savat",
+    "navOrders": "Buyurtmalar",
+    "navProfile": "Profil",
+    "searchHint": "Mahsulot qidirish...",
+    "searchResults": "{count} ta natija",
+    "@searchResults": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "searchEmpty": "Hech narsa topilmadi",
+    "searchEmptyDesc": "Boshqa so'z bilan qidirib ko'ring",
+    "popularSearches": "Ommabop qidiruvlar",
+    "categoryTitle": "Kategoriyalar",
+    "noCategories": "Kategoriyalar yo'q",
+    "popularProducts": "Ommabop mahsulotlar",
+    "featuredProducts": "Tavsiya etamiz",
+    "homeNewProducts": "Yangi mahsulotlar",
+    "noProductsYet": "Hozircha mahsulot yo'q",
+    "newArrivals": "Yangi kelganlar",
+    "discounts": "Chegirmalar",
+    "categoryProductsTitle": "Mahsulotlar",
+    "noProductsInCategory": "Bu kategoriyada mahsulot yo'q",
+    "allProducts": "Barcha mahsulotlar",
+    "productsCount": "{count} ta mahsulot",
+    "@productsCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "addToCart": "Savatga",
+    "addToCartLong": "🛒 Savatga qo'shish",
+    "inStock": "Mavjud",
+    "outOfStock": "Tugagan",
+    "newBadge": "Yangi",
+    "saleBadge": "Chegirma",
+    "sizeSelect": "Hajm tanlash",
+    "selectSize": "Hajmni tanlang",
+    "productDetailTitle": "Mahsulot",
+    "notAvailable": "Mavjud emas",
+    "addToCartButton": "Savatga qo'shish",
+    "addedToCartNamed": "{name} savatga qo'shildi",
+    "@addedToCartNamed": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "skinType": "Teri turi",
+    "ingredients": "Tarkibi",
+    "description": "Tavsif",
+    "reviews": "Sharhlar",
+    "relatedProducts": "O'xshash mahsulotlar",
+    "noReviews": "Hali sharh yo'q",
+    "cartTitle": "Savatingiz",
+    "cartEmpty": "Savat bo'sh",
+    "cartEmptyDesc": "Mahsulotlarni savatga qo'shing",
+    "goShopping": "Xarid qilish",
+    "subtotal": "Mahsulotlar",
+    "delivery": "Yetkazish",
+    "free": "Bepul",
+    "total": "Jami",
+    "promoHint": "Promo kod kiriting",
+    "apply": "Qo'llash",
+    "checkout": "Raslashtirishga o'tish →",
+    "clearCart": "🗑️ Savatni tozalash",
+    "clear": "Tozalash",
+    "clearCartTitle": "Savatni tozalash",
+    "clearCartConfirm": "Barcha mahsulotlarni savatdan olib tashlamoqchimisiz?",
+    "dialogCancel": "Bekor",
+    "cartEmptyHint": "Mahsulotlarni savatga qo'shib, buyurtma bering",
+    "promoCodeHint": "Promokod",
+    "deliveryFee": "Yetkazib berish",
+    "discount": "Chegirma",
+    "checkoutButton": "Buyurtma berish",
+    "promoNotFound": "Promo kod topilmadi",
+    "promoDisabled": "Promo kod faol emas",
+    "promoNotStarted": "Promo kod hali kuchga kirmagan",
+    "promoExpired": "Promo kodning muddati o'tgan",
+    "promoUsageLimit": "Promo koddan foydalanish limiti tugagan",
+    "promoMinOrderRequired": "Promo uchun kamida {amount} buyurtma kerak",
+    "@promoMinOrderRequired": {
+        "placeholders": {
+            "amount": {
+                "type": "String"
+            }
+        }
+    },
+    "promoMinOrderNotReached": "Buyurtma summasi yetarli emas",
+    "checkoutDeliveryAddress": "Yetkazib berish manzili",
+    "checkoutPaymentMethod": "To'lov usuli",
+    "checkoutOrderSummary": "Buyurtma xulosasi",
+    "fieldRegion": "Viloyat",
+    "fieldDistrictCity": "Tuman / Shahar",
+    "fieldStreetHouse": "Ko'cha, uy raqami",
+    "fieldHouseOptional": "Uy (ixtiyoriy)",
+    "fieldApartmentOptional": "Xonadon (ixtiyoriy)",
+    "fieldDistrict": "Tuman",
+    "fieldStreet": "Ko'cha",
+    "fieldRequired": "{field} kiritish shart",
+    "@fieldRequired": {
+        "placeholders": {
+            "field": {
+                "type": "String"
+            }
+        }
+    },
+    "paymentCash": "Naqd pul",
+    "paymentCardTransfer": "Karta o'tkazma",
+    "summaryItemsCount": "{count} ta mahsulot",
+    "@summaryItemsCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "freeDeliveryNote": "200 000 so'mdan yuqori buyurtmalarda yetkazish bepul",
+    "stepAddress": "📍 Manzil",
+    "stepPayment": "💳 To'lov",
+    "stepConfirm": "✅ Tasdiqlash",
+    "deliveryAddress": "Yetkazish manzili",
+    "region": "Viloyat/Shahar",
+    "district": "Tuman",
+    "street": "Ko'cha, uy",
+    "paymentMethod": "To'lov usuli",
+    "cash": "Naqd pul",
+    "cashDesc": "Yetkazishda to'lash",
+    "payme": "Payme",
+    "click": "Click",
+    "cardTransfer": "Bank kartaga o'tkazma",
+    "cardNotice": "Quyidagi karta raqamiga summani o'tkazing",
+    "placeOrder": "✅ Buyurtma berish",
+    "orderPlaced": "Buyurtmangiz qabul qilindi!",
+    "orderSuccessTitle": "Buyurtma muvaffaqiyatli!",
+    "orderSuccessDesc": "Tez orada siz bilan bog'lanamiz",
+    "orderAcceptedTitle": "Buyurtma qabul qilindi!",
+    "orderAcceptedDesc": "Tez orada siz bilan bog'lanamiz.",
+    "continueShopping": "Xarid qilishni davom ettirish",
+    "myOrders": "Buyurtmalarim",
+    "noOrders": "Buyurtmalar yo'q",
+    "noOrdersDesc": "Birinchi buyurtmangizni bering",
+    "noOrdersHint": "Siz hali hech narsa buyurtma qilmagansiz",
+    "cancelOrderButton": "Bekor qilish",
+    "cancelOrderTitle": "Buyurtmani bekor qilish",
+    "cancelOrderConfirm": "{orderNumber} buyurtmasini bekor qilmoqchimisiz?",
+    "@cancelOrderConfirm": {
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "no": "Yo'q",
+    "yesCancelOrder": "Ha, bekor qilish",
+    "orderDetail": "Buyurtma batafsili",
+    "orderDetailTitle": "Buyurtma tafsiloti",
+    "orderItemsSection": "Mahsulotlar",
+    "paymentMethodLabel": "To'lov usuli:",
+    "addressHouse": "Uy: {house}",
+    "@addressHouse": {
+        "placeholders": {
+            "house": {
+                "type": "String"
+            }
+        }
+    },
+    "addressApartment": "Xonadon: {apartment}",
+    "@addressApartment": {
+        "placeholders": {
+            "apartment": {
+                "type": "String"
+            }
+        }
+    },
+    "tracking": "Yetkazish jarayoni",
+    "cancelOrder": "❌ Buyurtmani bekor qilish",
+    "statusPending": "Kutilmoqda",
+    "statusConfirmed": "Tasdiqlangan",
+    "statusProcessing": "Tayyorlanmoqda",
+    "statusShipped": "Jo'natildi",
+    "statusDelivering": "Yetkazilmoqda",
+    "statusDelivered": "Yetkazildi",
+    "statusCancelled": "Bekor qilindi",
+    "favorites": "Sevimlilar",
+    "noFavorites": "Sevimlilar yo'q",
+    "noFavoritesDesc": "Yoqtirgan mahsulotlaringizni saqlang",
+    "profile": "Profil",
+    "editProfile": "Profilni tahrirlash",
+    "myAddresses": "Manzillarim",
+    "notifications": "Bildirishnomalar",
+    "language": "Til",
+    "selectLanguage": "Tilni tanlang",
+    "uzbek": "O'zbekcha",
+    "russian": "Ruscha",
+    "help": "Yordam / FAQ",
+    "about": "Ilova haqida",
+    "logout": "Chiqish",
+    "adminPanel": "Admin Panel",
+    "adminDesc": "Do'konni boshqarish",
+    "dashboard": "Dashboard",
+    "adminProducts": "Mahsulotlar",
+    "adminCategories": "Kategoriyalar",
+    "adminOrders": "Buyurtmalar",
+    "adminBanners": "Bannerlar",
+    "totalRevenue": "Jami daromad",
+    "users": "Foydalanuvchilar",
+    "recentOrders": "So'nggi buyurtmalar",
+    "lowStock": "Kam qolgan mahsulotlar",
+    "allGood": "Barcha mahsulotlar yetarli",
+    "addNew": "+ Yangi qo'shish",
+    "edit": "Tahrirlash",
+    "delete": "O'chirish",
+    "save": "💾 Saqlash",
+    "cancel": "Bekor qilish",
+    "back": "← Orqaga",
+    "confirm": "Tasdiqlash",
+    "loginTitle": "Xush kelibsiz!",
+    "email": "Email",
+    "password": "Parol",
+    "login": "Kirish",
+    "register": "Ro'yxatdan o'tish",
+    "fullName": "To'liq ism",
+    "phone": "Telefon",
+    "welcome": "Xush kelibsiz",
+    "loginRequired": "Iltimos, avval tizimga kiring",
+    "fillAllFields": "Barcha maydonlarni to'ldiring",
+    "wrongCredentials": "Email yoki parol noto'g'ri",
+    "registrationSuccess": "Ro'yxatdan o'tdingiz!",
+    "emailExists": "Bu email allaqachon ro'yxatdan o'tgan",
+    "minPassword": "Parol kamida 6 ta belgi bo'lishi kerak",
+    "profileSaved": "Profil saqlandi!",
+    "addedToCart": "savatga qo'shildi!",
+    "removedFromCart": "Mahsulot savatdan o'chirildi",
+    "cartCleared": "Savat tozalandi",
+    "addedToFavorites": "Sevimlilarga qo'shildi!",
+    "removedFromFavorites": "Sevimlilardan o'chirildi",
+    "promoApplied": "qo'llandi!",
+    "promoInvalid": "Noto'g'ri promo kod",
+    "minOrder": "Minimal buyurtma",
+    "productSaved": "Mahsulot saqlandi!",
+    "productDeleted": "Mahsulot o'chirildi",
+    "categorySaved": "Kategoriya saqlandi!",
+    "categoryDeleted": "Kategoriya o'chirildi",
+    "bannerSaved": "Banner saqlandi!",
+    "bannerDeleted": "Banner o'chirildi",
+    "orderStatusUpdated": "Buyurtma holati yangilandi",
+    "confirmDelete": "O'chirishni xohlaysizmi?",
+    "requiredFields": "Majuriy maydonlarni to'ldiring",
+    "copied": "Nusxalandi!",
+    "errorOccurred": "Xatolik yuz berdi",
+    "retry": "Qayta urinish",
+    "noInternet": "Internet aloqasi yo'q",
+    "rateLimitError": "Juda ko'p urinish qilindi. Iltimos, bir necha daqiqadan keyin qayta urinib ko'ring.",
+    "loading": "Yuklanmoqda...",
+    "price": "Narx",
+    "discountPrice": "Chegirma narxi",
+    "category": "Kategoriya",
+    "stock": "Ombor soni",
+    "shortDesc": "Qisqacha tavsif",
+    "fullDesc": "To'liq tavsif",
+    "rating": "Reyting",
+    "reviewCount": "Sharhlar soni",
+    "isNew": "Yangi mahsulot",
+    "isFeatured": "Tanlangan",
+    "status": "Holat",
+    "active": "Faol"
+}

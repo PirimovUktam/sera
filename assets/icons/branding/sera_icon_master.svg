@@ -1,0 +1,25 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!--
+    SERA — yakuniy ilova ikonkasi (master, 1024x1024)
+    Fon: iliq lyuks gradient #A87850 -> #C9956B (diagonal)
+    Belgi: bitta maxsus serif "S", rang #FFFBF7
+    Qoidalar: matn yo'q, dekoratsiya yo'q, faqat "S".
+    Eslatma: "S" hozir Cormorant Garamond serif <text> bilan. Production
+    eksportdan OLDIN harf vektor path'ga (outline) aylantirilishi shart —
+    shrift mavjudligiga bog'liq bo'lmasligi uchun.
+  -->
+  <defs>
+    <linearGradient id="seraBg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A87850"/>
+      <stop offset="1" stop-color="#C9956B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fon (full-bleed, Android adaptive background bilan bir xil) -->
+  <rect width="1024" height="1024" fill="url(#seraBg)"/>
+
+  <!-- Belgi: markazda, adaptive xavfsiz zona ichida (markaziy ~60%) -->
+  <text x="512" y="528" text-anchor="middle" dominant-baseline="central"
+        font-family="'Cormorant Garamond','Times New Roman',Georgia,serif"
+        font-weight="600" font-size="660" fill="#FFFBF7">S</text>
+</svg>

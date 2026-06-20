@@ -1,0 +1,128 @@
+name: sera
+description: "Sera - kosmetika onlayn do'koni (Qarshi, O'zbekiston)."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_bloc: ^9.1.1
+  bloc: ^9.2.1
+  equatable: ^2.0.7
+
+  # Dependency injection
+  get_it: ^7.7.0
+
+  # Backend (Supabase) — Auth/DB/Storage. Hozircha faqat ulanish; auth oqimi
+  # keyingi bosqichda. Konfiguratsiya --dart-define orqali (SupabaseConfig).
+  supabase_flutter: ^2.8.0
+
+  # Navigation
+  go_router: ^16.3.0
+
+  # Networking
+  dio: ^5.9.0
+  retrofit: ^4.7.3
+
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.5.3
+
+  # Serialization
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+
+  # UI / media
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  carousel_slider: ^5.1.1
+  smooth_page_indicator: ^1.2.1
+  flutter_rating_bar: ^4.0.1
+  badges: ^3.1.2
+  lottie: ^3.3.1
+
+  # Utilities
+  intl: any
+  url_launcher: ^6.3.2
+  webview_flutter: ^4.13.0
+  image_picker: ^1.1.2
+  permission_handler: ^12.0.0+1
+  firebase_core: ^4.10.0
+  firebase_crashlytics: ^5.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^10.0.0
+
+  freezed: ^3.2.3
+  json_serializable: ^6.11.1
+  build_runner: ^2.7.1
+  retrofit_generator: ^10.0.6
+
+  flutter_lints: ^6.0.0
+
+  # App ikon generatori. PNG manbalardan Android adaptive + iOS ikonlarini
+  # generatsiya qiladi. Ishga tushirish:
+  #   dart run flutter_launcher_icons
+  # ESLATMA: image_path / foreground PNG fayllari MAVJUD bo'lishi shart
+  # (SVG qabul qilmaydi). SVG manbalar: assets/icons/branding/*.svg —
+  # ularni 1024x1024 PNG ga eksport qiling (dizayn vositasi yoki rasterizer).
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  # iOS/Android master (1024x1024, alfasiz fon).
+  image_path: "assets/icons/branding/sera_icon_master.png"
+  # Android adaptive icon qatlamlari.
+  adaptive_icon_background: "assets/icons/branding/sera_icon_background.png"
+  adaptive_icon_foreground: "assets/icons/branding/sera_icon_foreground.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/lottie/
+
+  # Shriftlar — design_spec.md ga muvofiq (Display: Cormorant Garamond, Body: DM Sans).
+  # Ikkalasi ham variable font (bitta TTF barcha og'irliklarni qamraydi); Flutter
+  # engine `fontWeight` ni `wght` o'qiga map qiladi. Litsenziya: SIL OFL
+  # (assets/fonts/OFL-*.txt). Family nomlari AppTextStyles dagi qiymatlarga mos.
+  fonts:
+    - family: CormorantGaramond
+      fonts:
+        - asset: assets/fonts/CormorantGaramond-VariableFont_wght.ttf
+          weight: 400
+        - asset: assets/fonts/CormorantGaramond-VariableFont_wght.ttf
+          weight: 500
+        - asset: assets/fonts/CormorantGaramond-VariableFont_wght.ttf
+          weight: 600
+        - asset: assets/fonts/CormorantGaramond-VariableFont_wght.ttf
+          weight: 700
+    - family: DMSans
+      fonts:
+        - asset: assets/fonts/DMSans-VariableFont_opsz_wght.ttf
+          weight: 300
+        - asset: assets/fonts/DMSans-VariableFont_opsz_wght.ttf
+          weight: 400
+        - asset: assets/fonts/DMSans-VariableFont_opsz_wght.ttf
+          weight: 500
+        - asset: assets/fonts/DMSans-VariableFont_opsz_wght.ttf
+          weight: 600
+        - asset: assets/fonts/DMSans-VariableFont_opsz_wght.ttf
+          weight: 700
